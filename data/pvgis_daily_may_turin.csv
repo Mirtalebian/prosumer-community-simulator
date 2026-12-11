@@ -1,0 +1,39 @@
+Latitude (decimal degrees):	45.068
+Longitude (decimal degrees):	7.683
+Radiation database:	PVGIS-SARAH3
+
+Results for:	May
+Slope of plane (deg.):	35
+Azimuth (orientation) of plane (deg.):	0
+time(UTC)		G(i)		Gb(i)		Gd(i)		Gcs(i)
+00:00		0.0		0.0		0.0		0.0
+01:00		0.0		0.0		0.0		0.0
+02:00		0.0		0.0		0.0		0.0
+03:00		0.0		0.0		0.0		0.0
+04:00		1.71		0.0		1.67		47.37
+05:00		45.1		0.01		44.0		163.33
+06:00		160.79		61.66		95.49		365.66
+07:00		311.66		161.32		144.27		578.05
+08:00		478.76		278.15		191.97		763.23
+09:00		614.04		376.78		226.65		897.79
+10:00		683.23		425.06		246.62		968.17
+11:00		722.77		445.29		265.32		968.21
+12:00		706.47		430.98		263.56		897.9
+13:00		620.5		367.47		242.4		763.39
+14:00		504.23		288.52		206.81		578.25
+15:00		372.04		201.61		163.5		365.87
+16:00		231.29		105.85		120.66		163.5
+17:00		100.7		28.44		69.58		47.42
+18:00		24.4		0.0		23.89		0.0
+19:00		0.0		0.0		0.0		0.0
+20:00		0.0		0.0		0.0		0.0
+21:00		0.0		0.0		0.0		0.0
+22:00		0.0		0.0		0.0		0.0
+23:00		0.0		0.0		0.0		0.0
+
+G(i):  Global irradiance on a fixed plane (W/m2)
+Gb(i): Direct irradiance on a fixed plane (W/m2)
+Gd(i): Diffuse irradiance on a fixed plane (W/m2)
+Gcs(i): Global clear-sky irradiance on a fixed plane (W/m2)
+
+PVGIS (c) European Union, 2001-2026
